@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# macOS
+.DS_Store
+
+# Pengaturan VS Code lokal
+.vscode/
+
+# Dataset mentah & arsip besar
+dataset-sementara/
+*.zip
+*.tar.gz
+*.parquet
