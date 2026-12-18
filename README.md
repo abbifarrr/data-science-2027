@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # Data Science Journey 2027
 
 Learning hub for my 1-year Data Science roadmap (**January 4 – December 26, 2027**), aligned with the Universitas Andalas academic calendar.
